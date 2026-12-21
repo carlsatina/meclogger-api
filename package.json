@@ -70,6 +70,7 @@
     "swagger-parser": "npm:@apidevtools/swagger-parser@12.1.0",
     "@apidevtools/swagger-parser": "^12.1.0",
     "js-yaml": "^4.3.3",
-    "effect": "^3.22.6"
+    "effect": "^3.22.6",
+    "decode-uri-component": "^0.5.1"
   }
 }
